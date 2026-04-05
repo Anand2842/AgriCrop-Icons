@@ -1,0 +1,20 @@
+{
+  "name": "agricrop-icons",
+  "version": "1.0.0",
+  "description": "The Ultimate Collection of Crop Icons and Agricultural Images",
+  "private": true,
+  "main": "index.js",
+  "files": [
+    "."
+  ],
+  "keywords": [
+    "crop",
+    "icon",
+    "images",
+    "agriculture",
+    "farm",
+    "svg",
+    "png"
+  ],
+  "license": "Custom"
+}
