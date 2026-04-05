@@ -3,7 +3,7 @@
   <p>The **Ultimate** collection of high-quality crop icons, farm vectors, and agricultural images.</p>
 </div>
 
-![AgriCrop Icons Preview](/demo/public/assets/preview_hero.png)
+![AgriCrop Icons Preview](demo/public/assets/preview_hero.png)
 
 ## About
 
@@ -13,7 +13,7 @@ We provide these icons in a variety of styles and formats:
 - **Scalable Vector Graphics (SVG):** Perfect for rendering crisp icons at any size.
 - **Portable Network Graphics (PNG):** Available in 24px, 32px, and 64px for drop-in replacements.
 
-![Search Crop Icons](/demo/public/assets/preview_search.png)
+![Search Crop Icons](demo/public/assets/preview_search.png)
 
 ## License & Usage Rules
 
@@ -42,7 +42,7 @@ We have built a dedicated web view for easy discovery and downloading!
 3. Click on the icon card.
 4. Select your preferred format (SVG, PNG 24px, 32px, or 64px) to download.
 
-![AgriCrop Icon Variety](/demo/public/assets/preview_grid.png)
+![AgriCrop Icon Variety](demo/public/assets/preview_grid.png)
 
 ---
 
